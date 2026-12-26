@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04060e"/>
+      <stop offset="55%" stop-color="#0b1024"/>
+      <stop offset="100%" stop-color="#080a14"/>
+    </linearGradient>
+
+    <radialGradient id="crimsonHalo" cx="50%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#ff2a6d" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#7b1fa2" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#080a14" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="pineHalo" cx="50%" cy="34%" r="36%">
+      <stop offset="0%" stop-color="#05f2af" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#38e8ff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#080a14" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="treeEdge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38e8ff"/>
+      <stop offset="55%" stop-color="#05f2af"/>
+      <stop offset="100%" stop-color="#22f59e"/>
+    </linearGradient>
+
+    <linearGradient id="treeFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#05f2af" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38e8ff" stop-opacity="0.03"/>
+    </linearGradient>
+
+    <linearGradient id="ribbonGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff4d88"/>
+      <stop offset="50%" stop-color="#ffd166"/>
+      <stop offset="100%" stop-color="#38e8ff"/>
+    </linearGradient>
+
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#38e8ff" fill-opacity="0.05"/>
+    </pattern>
+  </defs>
+
+  <style>
+    @keyframes snowFallSlow {
+      0% { transform: translateY(-40px) translateX(0px); opacity: 0; }
+      10% { opacity: 0.85; }
+      90% { opacity: 0.85; }
+      100% { transform: translateY(940px) translateX(28px); opacity: 0; }
+    }
+    @keyframes snowFallMed {
+      0% { transform: translateY(-50px) translateX(0px); opacity: 0; }
+      12% { opacity: 0.9; }
+      88% { opacity: 0.75; }
+      100% { transform: translateY(950px) translateX(-24px); opacity: 0; }
+    }
+    @keyframes snowFallFast {
+      0% { transform: translateY(-30px) translateX(0px); opacity: 0; }
+      10% { opacity: 0.7; }
+      90% { opacity: 0.7; }
+      100% { transform: translateY(930px) translateX(16px); opacity: 0; }
+    }
+    @keyframes pulseStar {
+      0%, 100% { opacity: 0.85; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+    @keyframes blinkA {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 0.25; }
+    }
+    @keyframes blinkB {
+      0%, 100% { opacity: 0.30; }
+      50% { opacity: 1; }
+    }
+    @keyframes scanPulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.85; }
+    }
+    .sf-slow { animation: snowFallSlow 14s linear infinite; }
+    .sf-med { animation: snowFallMed 10s linear infinite; }
+    .sf-fast { animation: snowFallFast 7.5s linear infinite; }
+    .star-pulse { transform-origin: 800px 92px; animation: pulseStar 3.2s ease-in-out infinite; }
+    .blink-a { animation: blinkA 2.4s ease-in-out infinite; }
+    .blink-b { animation: blinkB 2.9s ease-in-out infinite; }
+    .scan-pulse { animation: scanPulse 4s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .sf-slow, .sf-med, .sf-fast, .star-pulse, .blink-a, .blink-b, .scan-pulse {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <!-- Sky & Ambient Glows -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#crimsonHalo)"/>
+  <rect width="1600" height="900" fill="url(#pineHalo)"/>
+
+  <!-- Subtle Horizon Grid (upper-mid) -->
+  <g stroke="#38e8ff" stroke-opacity="0.10" stroke-width="1">
+    <line x1="0" y1="470" x2="1600" y2="470"/>
+    <line x1="0" y1="495" x2="1600" y2="495"/>
+    <line x1="0" y1="530" x2="1600" y2="530"/>
+    <line x1="0" y1="580" x2="1600" y2="580"/>
+    <line x1="800" y1="470" x2="120" y2="680"/>
+    <line x1="800" y1="470" x2="420" y2="680"/>
+    <line x1="800" y1="470" x2="640" y2="680"/>
+    <line x1="800" y1="470" x2="960" y2="680"/>
+    <line x1="800" y1="470" x2="1180" y2="680"/>
+    <line x1="800" y1="470" x2="1480" y2="680"/>
+  </g>
+
+  <!-- Distant Cyberpunk Skyline -->
+  <g fill="#070a16" stroke="#1e2a4a" stroke-width="1">
+    <rect x="40" y="310" width="90" height="160"/>
+    <rect x="145" y="250" width="75" height="220"/>
+    <rect x="235" y="340" width="110" height="130"/>
+    <rect x="360" y="280" width="80" height="190"/>
+    <rect x="455" y="365" width="95" height="105"/>
+    <rect x="1050" y="350" width="95" height="120"/>
+    <rect x="1160" y="270" width="85" height="200"/>
+    <rect x="1260" y="330" width="105" height="140"/>
+    <rect x="1380" y="240" width="80" height="230"/>
+    <rect x="1475" y="305" width="95" height="165"/>
+  </g>
+
+  <!-- Skyline Neon Windows -->
+  <g>
+    <rect x="160" y="272" width="10" height="4" fill="#ff4d88" class="blink-a"/>
+    <rect x="185" y="290" width="12" height="4" fill="#38e8ff"/>
+    <rect x="160" y="318" width="14" height="4" fill="#ffd166" class="blink-b"/>
+    <rect x="378" y="305" width="12" height="4" fill="#05f2af"/>
+    <rect x="398" y="330" width="10" height="4" fill="#ff4d88" class="blink-b"/>
+    <rect x="260" y="365" width="18" height="4" fill="#38e8ff" class="blink-a"/>
+    <rect x="1180" y="295" width="12" height="4" fill="#ff4d88"/>
+    <rect x="1205" y="320" width="10" height="4" fill="#05f2af" class="blink-a"/>
+    <rect x="1398" y="268" width="14" height="4" fill="#ffd166" class="blink-b"/>
+    <rect x="1420" y="296" width="12" height="4" fill="#38e8ff"/>
+    <rect x="1290" y="358" width="16" height="4" fill="#ff4d88" class="blink-a"/>
+  </g>
+
+  <!-- Hero Neon Cyber-Pine Tree -->
+  <g filter="url(#neonGlow)">
+    <!-- Trunk -->
+    <rect x="786" y="425" width="28" height="45" rx="3" fill="#14182e" stroke="#ff4d88" stroke-width="2"/>
+
+    <!-- Tier 3 (Bottom) -->
+    <polygon points="800,235 645,425 955,425" fill="url(#treeFill)" stroke="url(#treeEdge)" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Tier 2 (Middle) -->
+    <polygon points="800,165 685,320 915,320" fill="url(#treeFill)" stroke="url(#treeEdge)" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Tier 1 (Top) -->
+    <polygon points="800,108 725,220 875,220" fill="url(#treeFill)" stroke="url(#treeEdge)" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <!-- Holographic Data Ribbon -->
+    <path d="M 748,185 Q 805,212 854,195 M 712,272 Q 800,312 888,282 M 672,374 Q 800,420 928,382"
+          fill="none" stroke="url(#ribbonGrad)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="10 6" class="scan-pulse"/>
+  </g>
+
+  <!-- Glowing Cyber Ornaments -->
+  <g filter="url(#softGlow)">
+    <circle cx="776" cy="182" r="5.5" fill="#ff4d88" class="blink-a"/>
+    <circle cx="826" cy="196" r="5" fill="#ffd166" class="blink-b"/>
+    <circle cx="744" cy="272" r="6" fill="#38e8ff" class="blink-b"/>
+    <circle cx="802" cy="252" r="5.5" fill="#ff4d88" class="blink-a"/>
+    <circle cx="858" cy="285" r="6" fill="#ffd166" class="blink-a"/>
+    <circle cx="705" cy="368" r="6.5" fill="#ffd166" class="blink-b"/>
+    <circle cx="770" cy="348" r="6" fill="#38e8ff" class="blink-a"/>
+    <circle cx="835" cy="362" r="6.5" fill="#ff4d88" class="blink-b"/>
+    <circle cx="898" cy="388" r="6" fill="#05f2af" class="blink-a"/>
+  </g>
+
+  <!-- Cyber Star Topper -->
+  <g class="star-pulse" filter="url(#softGlow)">
+    <polygon points="800,62 809,83 832,85 814,100 820,122 800,110 780,122 786,100 768,85 791,83"
+             fill="#ffd166" stroke="#ff4d88" stroke-width="1.5" stroke-linejoin="round"/>
+    <circle cx="800" cy="94" r="5" fill="#ffffff"/>
+  </g>
+
+  <!-- Animated Digital Snow & Pixel Flakes -->
+  <g fill="#eef4ff">
+    <circle cx="120" cy="0" r="2.2" class="sf-slow" style="animation-delay: -2s"/>
+    <circle cx="240" cy="0" r="1.8" fill="#38e8ff" class="sf-med" style="animation-delay: -5s"/>
+    <rect x="330" y="0" width="4" height="4" transform="rotate(45 332 2)" class="sf-fast" style="animation-delay: -1s"/>
+    <circle cx="430" cy="0" r="2.5" class="sf-slow" style="animation-delay: -8s"/>
+    <circle cx="520" cy="0" r="1.6" fill="#67f5d0" class="sf-med" style="animation-delay: -3.5s"/>
+    <circle cx="610" cy="0" r="2.0" class="sf-fast" style="animation-delay: -6s"/>
+    <rect x="690" y="0" width="3.5" height="3.5" fill="#ff4d88" class="sf-slow" style="animation-delay: -11s"/>
+    <circle cx="760" cy="0" r="2.2" class="sf-med" style="animation-delay: -1.5s"/>
+    <circle cx="845" cy="0" r="1.8" fill="#38e8ff" class="sf-fast" style="animation-delay: -4.2s"/>
+    <circle cx="920" cy="0" r="2.4" class="sf-slow" style="animation-delay: -7s"/>
+    <rect x="1010" y="0" width="4" height="4" transform="rotate(45 1012 2)" fill="#ffd166" class="sf-med" style="animation-delay: -9s"/>
+    <circle cx="1100" cy="0" r="1.9" class="sf-fast" style="animation-delay: -2.8s"/>
+    <circle cx="1195" cy="0" r="2.3" fill="#67f5d0" class="sf-slow" style="animation-delay: -4s"/>
+    <circle cx="1290" cy="0" r="1.7" class="sf-med" style="animation-delay: -7.5s"/>
+    <rect x="1375" y="0" width="3.5" height="3.5" class="sf-fast" style="animation-delay: -0.8s"/>
+    <circle cx="1465" cy="0" r="2.4" fill="#38e8ff" class="sf-slow" style="animation-delay: -10s"/>
+    <circle cx="1540" cy="0" r="1.8" class="sf-med" style="animation-delay: -6.2s"/>
+
+    <!-- Second wave offset -->
+    <circle cx="185" cy="0" r="1.5" class="sf-fast" style="animation-delay: -3.2s"/>
+    <circle cx="380" cy="0" r="2.0" fill="#38e8ff" class="sf-med" style="animation-delay: -8.4s"/>
+    <circle cx="575" cy="0" r="1.6" class="sf-slow" style="animation-delay: -12.5s"/>
+    <circle cx="725" cy="0" r="2.1" fill="#ffd166" class="sf-fast" style="animation-delay: -5.4s"/>
+    <circle cx="885" cy="0" r="1.7" class="sf-med" style="animation-delay: -2.1s"/>
+    <circle cx="1060" cy="0" r="2.2" class="sf-slow" style="animation-delay: -6.7s"/>
+    <circle cx="1245" cy="0" r="1.5" fill="#ff4d88" class="sf-fast" style="animation-delay: -4.9s"/>
+    <circle cx="1420" cy="0" r="2.0" class="sf-med" style="animation-delay: -9.3s"/>
+  </g>
+
+  <!-- Subtle CRT Scanlines -->
+  <rect width="1600" height="900" fill="url(#scanlines)"/>
+</svg>

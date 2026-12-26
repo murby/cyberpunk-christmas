@@ -1,0 +1,9 @@
+{
+  "name": "cyberpunk-christmas",
+  "displayName": "Cyberpunk Christmas",
+  "version": "1.0.0",
+  "author": "Richard Murby",
+  "repository": "https://github.com/murby/cyberpunk-christmas",
+  "description": "Dark mode animated Cyberpunk Christmas UI theme with neon holly-crimson, cyber-pine mint, Night City skyline, and falling digital snow.",
+  "logo": "assets/logo.svg"
+}

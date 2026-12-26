@@ -1,0 +1,57 @@
+{
+  "id": "cyberpunk-christmas",
+  "label": "Cyberpunk Christmas",
+  "mode": "dark",
+  "seeds": {
+    "background": "#080a14",
+    "foreground": "#eef4ff",
+    "primary": "#ff4d88",
+    "primaryForeground": "#080a14",
+    "codeForeground": "#67f5d0",
+    "sidebar": "#060810",
+    "card": "#0e1222",
+    "homeGlow": "#ff2a6d38",
+    "border": "#38e8ff26",
+    "cardBorder": "#ff2a6d38",
+    "link": "#38e8ff",
+    "success": "#22f59e",
+    "warning": "#ffd166",
+    "error": "#ff4d6d",
+    "sidebarStrong": "#04060c",
+    "cardStrong": "#13182e",
+    "borderStrong": "#38e8ff4d",
+    "cardBorderStrong": "#ff2a6d66"
+  },
+  "syntax": {
+    "comment": "#6b7db3",
+    "punctuation": "#8ea4d2",
+    "property": "#38e8ff",
+    "deleted": "#ff4d6d",
+    "inserted": "#22f59e",
+    "tag": "#ff4d88",
+    "constant": "#ffd166",
+    "number": "#ffb74d",
+    "string": "#67f5d0",
+    "attrName": "#ffd166",
+    "builtin": "#38e8ff",
+    "operator": "#ff6b9d",
+    "variable": "#eef4ff",
+    "attrValue": "#67f5d0",
+    "keyword": "#ff4d88",
+    "function": "#70d6ff",
+    "className": "#ffd166",
+    "regex": "#c77dff"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-wallpaper.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}
